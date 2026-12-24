@@ -19,6 +19,8 @@ software/firmware próprio. Snapshot de **23/12/2026**.
 3. [Pesquisa profunda por firmware pronto](20-VALETON-GP180/PESQUISA-FIRMWARE-PRONTO-2026-12-23.md)
    — dois firmwares customizados prontos para GP-180 (Matrix R18 e VFX alpha2),
    hashes, o que cada um oferece e por que nenhum tem validação completa em hardware.
+4. [Objetivo: cadeias paralelas, cadeia livre e mais blocos](20-VALETON-GP180/OBJETIVO-CADEIAS-PARALELAS-2026-12-23.md)
+   — o que os firmwares prontos não entregam e o caminho técnico para chegar lá.
 
 ## O que já está estabelecido
 
