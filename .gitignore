@@ -1,0 +1,15 @@
+# Third-party clones and raw evidence belong outside this public snapshot.
+work/gp180/ref/
+work/gp180/ghidra_out/
+work/gp180/regions/
+work/gp180/regions_v111/
+work/gp180/flat/
+work/gp180/gfx/
+work/builds/
+__pycache__/
+*.pyc
+*.bin
+*.fwsc
+*.zip
+*.jpg
+*.png

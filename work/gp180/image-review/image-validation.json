@@ -1,0 +1,94 @@
+﻿{
+  "preset_files": 200,
+  "preset_sizes": {
+    "1128": 200
+  },
+  "name_at_2c_nonempty": 200,
+  "name_examples": {
+    "001-New GEN.prst": "New GEN.",
+    "002-Dark Clean.prst": "Dark Clean",
+    "003-Tweedy OD.prst": "Tweedy OD"
+  },
+  "block_status_counts": {
+    "0x0": 1658,
+    "0x1": 742
+  },
+  "blocks_with_status_word_03000006": 0,
+  "blocks_with_none_fxid_06000003": 1803,
+  "none_fxid_blocks_with_status_on": 199,
+  "block_fxid_family_counts": {
+    "0x06": 1803,
+    "0x00": 123,
+    "0x1a": 96,
+    "0x0c": 95,
+    "0x07": 92,
+    "0x03": 61,
+    "0x01": 44,
+    "0x0b": 33,
+    "0x04": 25,
+    "0x05": 11,
+    "0x08": 9,
+    "0x0a": 6,
+    "0x0f": 2
+  },
+  "float_params_checked": 36000,
+  "finite_float_params": 36000,
+  "global_mask_0x444_matches_enabled_bits": 200,
+  "image_ids_vs_gp180_suite_catalog": {
+    "Standard Compressor": {
+      "module": "PRE",
+      "variant": "COMP4",
+      "fxidHex": "0x00000001"
+    },
+    "Opto Compressor": {
+      "module": "MOD",
+      "variant": "G-Chorus",
+      "fxidHex": "0x04000001"
+    },
+    "Scream OD": {
+      "module": "DST",
+      "variant": "Scream OD",
+      "fxidHex": "0x03000008"
+    },
+    "Tweedy": {
+      "module": "AMP",
+      "variant": "Tweedy",
+      "fxidHex": "0x07000001"
+    },
+    "Boutique Clean": {
+      "module": "AMP",
+      "variant": "J-120 CL",
+      "fxidHex": "0x07000014"
+    },
+    "2x12 Clean": {
+      "module": "CAB",
+      "variant": "Twin 2x12",
+      "fxidHex": "0x1a000100"
+    },
+    "Analog Chorus": null,
+    "Uni-Vibe": {
+      "module": "MOD",
+      "variant": "Vibe",
+      "fxidHex": "0x04000020"
+    },
+    "Analog/Digi Delay": {
+      "module": "DLY",
+      "variant": "Digital Delay S",
+      "fxidHex": "0x0b00001f"
+    },
+    "Ethereal RVB": {
+      "module": "RVB",
+      "variant": "Sweet Space",
+      "fxidHex": "0x0c000008"
+    }
+  },
+  "catalog_size": 348,
+  "nam_slot_fxids": [
+    "0x10000000",
+    "0x10000001",
+    "0x10000002",
+    "0x10000003",
+    "0x10000004"
+  ],
+  "nfs_snap_tone_count": 100
+}

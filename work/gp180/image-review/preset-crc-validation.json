@@ -1,0 +1,75 @@
+{
+  "algorithm": "CRC-16, poly 0x8005 reflected (0xA001), no final xor, bytes [0x10:1124], big-endian stored at 0x0E",
+  "gp180_init_0x2380": {
+    "ok": 200,
+    "total": 200,
+    "mismatches": []
+  },
+  "gp180_init_0xe011_control": {
+    "ok": 0,
+    "total": 200,
+    "mismatches": [
+      {
+        "file": "001-New GEN.prst",
+        "stored": "0xf1a5",
+        "calc": "0x4061"
+      },
+      {
+        "file": "002-Dark Clean.prst",
+        "stored": "0xb438",
+        "calc": "0x05fc"
+      },
+      {
+        "file": "003-Tweedy OD.prst",
+        "stored": "0x984b",
+        "calc": "0x298f"
+      },
+      {
+        "file": "004-Foxy Clean.prst",
+        "stored": "0xc4e6",
+        "calc": "0x7522"
+      },
+      {
+        "file": "005-Foxy OD.prst",
+        "stored": "0x98ac",
+        "calc": "0x2968"
+      }
+    ]
+  },
+  "gp150_samples_init_0xe011": {
+    "ok": 12,
+    "total": 12,
+    "mismatches": []
+  },
+  "gp150_samples_init_0x2380_control": {
+    "ok": 0,
+    "total": 12,
+    "mismatches": [
+      {
+        "file": "gp150_skeleton.prst",
+        "stored": "0x76db",
+        "calc": "0xc71f"
+      },
+      {
+        "file": "slot00_baseline.prst",
+        "stored": "0x5300",
+        "calc": "0xe2c4"
+      },
+      {
+        "file": "readback_after_save_gain80.prst",
+        "stored": "0xa269",
+        "calc": "0x13ad"
+      },
+      {
+        "file": "200-Its GP150_NS.prst",
+        "stored": "0x6cab",
+        "calc": "0xdd6f"
+      },
+      {
+        "file": "200-Its GP150_NS_GAIN_60.prst",
+        "stored": "0x12f0",
+        "calc": "0xa334"
+      }
+    ]
+  }
+}
