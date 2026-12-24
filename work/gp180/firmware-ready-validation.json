@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-23",
+  "scope": "Offline validation only; nothing was flashed or executed from these firmware images.",
+  "baseline_gp180_v1_1_1": {
+    "payload_bytes": 8131192,
+    "region_sizes": {"b": 5328716, "c": 339968, "d": 1238000, "e": 299008, "f": 262144, "g": 647036, "h": 16320}
+  },
+  "simonas_matrix_r18_gp180": {
+    "source_url": "https://simonas.uk/valeton/GP180_V1.1.1_Matrix.bin",
+    "file_bytes": 4487041,
+    "sha256": "2c67faee38c17b2e82dd85b196221f4dd9e6e4fd64567d1dfd32dffdeaff2deb",
+    "header_model": "GP-180",
+    "header_version": "V1.1.1",
+    "payload_bytes": 8727984,
+    "htfw_crc_global_ok": true,
+    "htfw_section_crcs_all_ok": true,
+    "region_sizes": {"b": 5329300, "c": 339968, "d": 1834208, "e": 299008, "f": 262144, "g": 647036, "h": 16320},
+    "changed_sections_vs_stock": {"b": 584, "d": 596208},
+    "app_s2_sdram_copy_bytes": 5109104,
+    "vendor_hardware_claim": "Site: GP-150 user hardware testing; GP-180 passed offline tests and still needs full hardware validation."
+  },
+  "ricardojlrufino_vfx_alpha2_gp180": {
+    "source_url": "https://github.com/ricardojlrufino/vfx-firmware/releases/download/v0.1.0-alpha.2/GP-180_V1.1.1_vfx_v0.1.0-alpha2.bin",
+    "release_url": "https://github.com/ricardojlrufino/vfx-firmware/releases/tag/v0.1.0-alpha.2",
+    "file_bytes": 5027399,
+    "sha256": "8dee41164726168220b1f8171a79b1e1351b8966b97708b5d655ab1565a218e1",
+    "header_model": "GP-180",
+    "header_version": "V1.1.1",
+    "payload_bytes": 8136388,
+    "htfw_crc_global_ok": true,
+    "htfw_section_crcs_all_ok": true,
+    "region_sizes": {"b": 5333912, "c": 339968, "d": 1238000, "e": 299008, "f": 262144, "g": 647036, "h": 16320},
+    "changed_sections_vs_stock": {"b": 5196},
+    "app_s2_sdram_copy_bytes": 5108521,
+    "vendor_hardware_claim": "SDK target.json marks every GP-180 block proof as 'build'; no 'device' proof. README says GP-150 is tested on a pedal for PRE, NR, MOD, DLY."
+  }
+}

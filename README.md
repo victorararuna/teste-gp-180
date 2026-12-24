@@ -16,6 +16,9 @@ software/firmware próprio. Snapshot de **23/12/2026**.
 2. [Editores, bibliotecários e referências](20-VALETON-GP180/ECOSSISTEMA-EDITORES-E-BIBLIOTECAS-2026-12-23.md)
    — leitura do VLTN Tone Studio, GP200 Studio, valeton-gp150-editor,
    Valeton-GP180-Rev-Eng, gp150-htfw, OpenGP150, gist e driver-fix.
+3. [Pesquisa profunda por firmware pronto](20-VALETON-GP180/PESQUISA-FIRMWARE-PRONTO-2026-12-23.md)
+   — dois firmwares customizados prontos para GP-180 (Matrix R18 e VFX alpha2),
+   hashes, o que cada um oferece e por que nenhum tem validação completa em hardware.
 
 ## O que já está estabelecido
 
@@ -99,10 +102,33 @@ versionado aqui já foi produzido assim.
   terceiros pertencem a seus donos. Use por sua conta e risco; modificação de
   firmware pode anular garantia e danificar o aparelho.
 
+## Atualização: há firmware customizado pronto
+
+A pesquisa de 23/12 encontrou **dois firmwares customizados prontos para a
+GP-180**, ambos experimentais e sem validação completa em hardware:
+
+- **Valeton Matrix R18 (Simonas)** — binário fechado com blocos universais,
+  efeitos duplicados e efeitos novos (OC2, 2bandComp, Bass Synth, MiniMoog,
+  Stereo Balance). O site diz que a **GP-180 passou só em testes offline** e
+  ainda precisa de validação em hardware. Exige a Suite Matrix própria.
+- **VFX firmware alpha2 (ricardojlrufino)** — firmware baseado no stock 1.1.1
+  com suporte a efeitos programáveis VFX. Tem especificação, SDK e extrator de
+  efeitos de fábrica abertos (MIT/GPL), mas o alvo GP-180 só tem prova
+  `build`; o firmware é alpha e o binário não tem fonte público.
+
+Os arquivos foram baixados e validados offline: modelo GP-180, versão V1.1.1,
+CRC global e 7/7 CRC de seção OK. O VFX altera só a região `b` (+5.196 B); o
+Matrix R18 altera `b` (+584 B) e `d` (+596.208 B). **CRC válido não é prova de
+boot nem de segurança em hardware.** Detalhes, hashes, links e riscos em
+[PESQUISA-FIRMWARE-PRONTO-2026-12-23.md](20-VALETON-GP180/PESQUISA-FIRMWARE-PRONTO-2026-12-23.md)
+e `work/gp180/firmware-ready-validation.json`.
+
 ## Estado curto
 
-**Dá para fazer um firmware customizado “incremental” do GP-180** a partir do
-oficial 1.1.1: arte/UI, presets e, com trabalho adicional de code caves/hook,
-otimização de kernel ou novas funções. **Não existe ainda um firmware
-totalmente independente pronto para GP-180** — o OpenGP150 é uma base
-promissora de baixo nível, mas ainda sem suporte ao modelo.
+**Há firmware customizado pronto para a GP-180** (Matrix R18 e VFX alpha2), mas
+nenhum com validação completa em hardware. O caminho mais alinhado a criar
+efeitos próprios é o **VFX**: firmware + SDK/spec aberto. O caminho de menor
+esforço para funcionalidades prontas é o **Matrix R18**. Continua valendo o
+gate: backup, recuperação testada e ensaio controlado antes de gravar. Um
+firmware totalmente independente (substituir o stock) ainda não existe; o
+OpenGP150 é uma base promissora, mas sem suporte ao modelo.
