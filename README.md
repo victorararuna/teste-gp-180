@@ -26,6 +26,8 @@ software/firmware próprio. Snapshot de **23/12/2026**.
 6. [Mapa do executor da cadeia — PendSV em b1](20-VALETON-GP180/MAPA-EXECUTOR-CADEIA-2026-12-27.md)
    — 27/12: o laço real não está em `d`; está em `0x0001E208` (PendSV),
    com ordem em `0x2025C5A0`, buffers de bloco e acumulador `0x2025A1C4`.
+7. [O que aproveitar do Ampero II Stage](20-VALETON-GP180/APROVEITAMENTO-AMPERO-STAGE-2026-12-27.md)
+   — orçamento de DSP, modelo de cenas, kernels C99 e harness Rust do Stage.
 
 ## O que já está estabelecido
 
