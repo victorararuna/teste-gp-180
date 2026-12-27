@@ -77,3 +77,10 @@ Uma proposta inicial razoável é: **duas vias paralelas, mesma entrada, soma na
 saída, usando primeiro os 12 blocos existentes**. Se isso for o desejado, o
 próximo passo offline é mapear o executor da cadeia no MainDSP e propor o
 mínimo de patch para split/mix.
+
+## Atualização 26/12 — referência Tank Pro
+
+O usuário esclareceu que o alvo é o tipo de arquitetura feita no Tank Pro:
+paralelo, cadeia livre, mais blocos, cenas robustas e gestos. O plano de
+tradução dessa referência para o GP-180 está em
+[`PLANO-ESTILO-TANKPRO-2026-12-26.md`](PLANO-ESTILO-TANKPRO-2026-12-26.md).

@@ -21,6 +21,8 @@ software/firmware próprio. Snapshot de **23/12/2026**.
    hashes, o que cada um oferece e por que nenhum tem validação completa em hardware.
 4. [Objetivo: cadeias paralelas, cadeia livre e mais blocos](20-VALETON-GP180/OBJETIVO-CADEIAS-PARALELAS-2026-12-23.md)
    — o que os firmwares prontos não entregam e o caminho técnico para chegar lá.
+5. [Plano estilo Tank Pro para GP-180](20-VALETON-GP180/PLANO-ESTILO-TANKPRO-2026-12-26.md)
+   — referência NGD6b (20 slots, 4 ramos, cenas, gestos) e a ordem de ataque no GP-180.
 
 ## O que já está estabelecido
 
