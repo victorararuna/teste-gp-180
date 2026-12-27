@@ -23,8 +23,19 @@ software/firmware próprio. Snapshot de **23/12/2026**.
    — o que os firmwares prontos não entregam e o caminho técnico para chegar lá.
 5. [Plano estilo Tank Pro para GP-180](20-VALETON-GP180/PLANO-ESTILO-TANKPRO-2026-12-26.md)
    — referência NGD6b (20 slots, 4 ramos, cenas, gestos) e a ordem de ataque no GP-180.
+6. [Mapa do executor da cadeia — PendSV em b1](20-VALETON-GP180/MAPA-EXECUTOR-CADEIA-2026-12-27.md)
+   — 27/12: o laço real não está em `d`; está em `0x0001E208` (PendSV),
+   com ordem em `0x2025C5A0`, buffers de bloco e acumulador `0x2025A1C4`.
 
 ## O que já está estabelecido
+
+> **Correção de 27/12:** a região `d` (“MainDSP”) é uma **biblioteca relocável**
+> carregada para `0x81400000` pelo loader `0x3EB4`, não um segundo núcleo em
+> XIP. O **laço real da cadeia** está em `b1` ITCM: `0x0001E208` (handler
+> PendSV). Ele lê a sequência em `0x2025C5A0` e chama por slot o dispatcher
+> `0x4300`. O mapa, os buffers e o acumulador final estão em
+> [MAPA-EXECUTOR-CADEIA-2026-12-27.md](20-VALETON-GP180/MAPA-EXECUTOR-CADEIA-2026-12-27.md).
+> Textos anteriores que dizem “d em XIP” descrevem a hipótese antiga.
 
 - **GP-180 = família NXP i.MX RT10xx / Cortex-M7F**, com RT1046 muito provável
   (schematic do FCC chamado `MIMXRT1046CORE`); a GP-150 tem marcação RT1064. Os

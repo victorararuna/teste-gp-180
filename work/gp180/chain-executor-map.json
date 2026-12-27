@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-27",
+  "status": "static discovery, not yet executed in emulator",
+  "chain_executor": {
+    "region": "b1 (MainMCU ITCM)",
+    "entry_kind": "PendSV exception handler",
+    "vector_table_offset": "0x38",
+    "vector_table_value": "0x0001E209",
+    "function": "0x0001E208",
+    "size_bytes": 3930,
+    "loop_start": "0x1EB8E",
+    "loop_condition": "0x1EBD8..0x1EBDA (k < count, uxtb)",
+    "order_fetch": "0x1EB90 BL 0x467C -> byte[0x2025C5A0 + k]",
+    "count_fetch": "0x1EB36 BL 0x8DE8 -> u32[0x2025C588]",
+    "dispatch_call": "0x1EBBE BL 0x4300(slot, &stack_state_at_SP+0x940)",
+    "slot_param_fetch": "0x4664 -> 0x2025C5C4 + slot*0x3C",
+    "enabled_bit_fetch": "0x463C -> (u32[0x2025C58C] >> slot) & 1"
+  },
+  "dispatch": {
+    "function": "0x00004300",
+    "handler_table": "0x20266760",
+    "handler_method_offset": "0x20",
+    "parameter_method_offset_example": "0x1C (via 0x42E2)",
+    "object_magic_seen": "0xFFAA55AA"
+  },
+  "state": {
+    "stateA": "0x2025AB8C",
+    "stateB": "0x2025BB8C",
+    "order_used_by_loop": "0x2025C5A0",
+    "order_offset": "stateA+0x1A14",
+    "order_source_observed": "stateA+0x278 copied to stateA+0x1A14 by 0xAE84",
+    "preset_copy_geometry": "stateA+0x200 appears to hold the 1128-byte preset copy; .prst order 0x78 -> stateA+0x278; .prst block0 parameter 0xB4 -> stateA+0x2B4",
+    "ordered_params": "0x2025C5C4",
+    "ordered_params_offset": "stateA+0x1A38, 12 x 0x3C bytes",
+    "count": "0x2025C588",
+    "count_offset": "stateB+0x9FC",
+    "enabled_mask": "0x2025C58C",
+    "enabled_mask_offset": "stateB+0xA00",
+    "special_cab_flags": "stateA+0x1D08, via 0x4650(0/1)"
+  },
+  "buffers": {
+    "main": "stack SP+0x0000, float[128], 64 interleaved stereo float32 frames (512 bytes)",
+    "aux": "stack SP+0x0D68, float[133] (532 bytes), passed as 4th argument",
+    "stack_state_for_dispatch": "SP+0x940",
+    "final_planar_accumulator": "0x2025A1C4 (L[64] at +0, R[64] at +0x100)",
+    "final_packed_output": "double buffer 0x202590E0 / 0x202592E0, selected by toggle at 0x20258048"
+  },
+  "d_library": {
+    "source_address": "0x60800000",
+    "relocated_destination": "0x81400000",
+    "address_delta_after_load": "0x1AC00000",
+    "header_group_count_offset": "0x14",
+    "header_group_count": 12,
+    "header_size": "0x12E3F0",
+    "loader": "0x00003EB4",
+    "loader_call_site": "0x000271F2",
+    "loader_destination_literal_at": "0x00027290"
+  },
+  "open": [
+    "Resolve concrete process pointers at 0x20266760[slot]+0x20 after loader/init in emulator.",
+    "Confirm the raw .prst order parser that writes stateA+0x278 (current link is geometric/inferential).",
+    "Execute PendSV loop or minimal dispatch harness in Unicorn to confirm arguments and output accumulator.",
+    "Design branch buffers and routing; extra slots require expanding 12-sized state arrays and dispatch table/instances."
+  ]
+}
