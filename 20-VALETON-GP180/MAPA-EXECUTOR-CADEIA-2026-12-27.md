@@ -22,7 +22,10 @@ r2 = 0x60800000          (cabeçalho/imagem a carregar)
 
 O call site é `0x000271F2`, dentro de `FUN_00026E70` (inicialização). O
 cabeçalho em `0x60800000` tem `0x14 = 12` grupos e `0x0C = 0x12E3F0` bytes;
-o loader confere soma de bytes, tamanho e relocaliza os ponteiros internos.
+os 12 grupos têm contagens `24, 5, 27, 2, 59, 4, 1, 5, 18, 15, 12, 1`
+(173 descritores de efeito no total — é um catálogo de algoritmos, não a
+ordem de slots). O loader confere soma de bytes, tamanho e relocaliza os
+ponteiros internos.
 Depois da carga, **um endereço anotado em `d` como `0x608xxxxx` corresponde a
 `0x814xxxxx`** (deslocamento `+0x1AC00000`). Ex.: `0x60856FB0 → 0x81456FB0`.
 Isso explica por que não se achavam ponteiros absolutos para os algoritmos
